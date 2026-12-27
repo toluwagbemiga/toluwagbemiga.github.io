@@ -80,7 +80,7 @@
     <aside class="card-facts" data-reveal>
       <dl>
         <div class="row"><dt>Based in</dt><dd>{{ p.contact.location }}</dd></div>
-        <div class="row"><dt>Experience</dt><dd>{{ p.years_experience }} years, currently at {{ current_company }}</dd></div>
+        <div class="row"><dt>Experience</dt><dd>{{ experience_summary }}</dd></div>
         <div class="row"><dt>Focus</dt><dd>{{ focus }}</dd></div>
         <div class="row"><dt>Core stack</dt><dd class="stack">{% for s in core_stack %}<span class="chip">{{ s }}</span>{% endfor %}</dd></div>
       </dl>
@@ -103,7 +103,7 @@
 <section id="skills">
   <div class="wrap">
     <div class="section-head"><span class="num">02</span><h2>What I work with</h2>
-      <p class="lede">Grouped by area. Everything here is in daily or recent use.</p>
+      <p class="lede">Grouped by area, with the web and WordPress stack first.</p>
     </div>
     <div data-reveal>
       {% for group in p.skills %}
@@ -125,7 +125,7 @@
         <div class="job-head">
           <h3>{{ job.title }}</h3>
           <span class="org">{{ job.company }}</span>
-          <span class="when">{{ job.start }} – {{ job.end }}</span>
+          <span class="when">{% if job.start == job.end %}{{ job.start }}{% else %}{{ job.start }} – {{ job.end }}{% endif %}</span>
         </div>
         <ul>{% for h in job.highlights %}<li>{{ h }}</li>{% endfor %}</ul>
       </article>
@@ -137,7 +137,7 @@
 <section id="projects">
   <div class="wrap">
     <div class="section-head"><span class="num">04</span><h2>Things I've built</h2>
-      <p class="lede">Side projects, client platforms and open source.</p>
+      <p class="lede">Client WordPress sites first, then web platforms, side projects and open source.</p>
     </div>
     <div class="filters" role="group" aria-label="Filter projects">
       {% for tag in tags %}<button class="filter" type="button" data-filter="{{ tag }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ tag }}</button>{% endfor %}
@@ -180,7 +180,7 @@
         {% for ed in p.education %}
         <div class="cred">
           <span class="name">{{ ed.degree }}{% if ed.field %}, {{ ed.field }}{% endif %}</span>
-          <span class="meta">{{ ed.institution }}</span>
+          <span class="meta">{{ ed.institution }}{% if ed.start %}, {{ ed.start }} – {{ ed.end }}{% elif ed.end %} · {{ ed.end }}{% endif %}{% if ed.details %} · {{ ed.details }}{% endif %}</span>
         </div>
         {% endfor %}
         {% if p.achievements %}
