@@ -1,6 +1,6 @@
 {
  "name": "Tolulope Gbenga",
- "headline": "Software Engineer — Android & Blockchain",
+ "headline": "Software Engineer · Full-Stack Web, WordPress and Android",
  "contact": {
   "email": "tolulopeoluwagbemiga06@gmail.com",
   "location": "Yaba, Lagos",
@@ -8,56 +8,21 @@
   "github": "https://www.github.com/toluwagbemiga",
   "website": ""
  },
- "summary": "Android Software Engineer at ALAT (Wema Bank's digital banking app, 2M+ users) with 2+ years shipping production Kotlin and Jetpack Compose features within a 200+ engineer organization. Built the Wema Agent app end-to-end from scaffolding through pilot, and contributed to migrating ALAT's core app from XML Views to Compose. Parallel background in full-stack web (Laravel, Next.js) and Solidity smart contract development and security auditing.",
+ "summary": "Full-stack software engineer who has built websites and web platforms for clients since 2021 and runs Artix Solutions, a registered web design and development company in Lagos. Most of my client work is WordPress: custom child themes in modular PHP, custom plugins, WooCommerce with Paystack, and sites built on Astra and Elementor Pro. I also build in Laravel and Next.js, and I work as an Android software engineer in financial services, shipping Kotlin and Jetpack Compose to production through Git workflows, code review and CI.",
  "skills": [
   {
-   "category": "AI & Machine Learning",
+   "category": "WordPress",
    "items": [
-    "LLM application development (Qwen, Claude)",
-    "Model routing and cost optimisation",
-    "RAG and LLM orchestration",
-    "Fraud detection modelling",
-    "scikit-learn",
-    "Random Forest",
-    "Fine-tuning small open-source models with LoRA (Hugging Face; currently learning)"
-   ]
-  },
-  {
-   "category": "Programming Languages",
-   "items": [
-    "Kotlin",
-    "Solidity",
-    "PHP",
-    "Python",
-    "JavaScript",
-    "HTML",
-    "CSS",
-    "SQL",
-    "TypeScript",
-    "Go",
-    "Dart"
-   ]
-  },
-  {
-   "category": "Mobile Development",
-   "items": [
-    "Android",
-    "Jetpack Compose",
-    "KMP (Kotlin Multiplatform Mobile)",
-    "Coroutines",
-    "Hilt",
-    "Flutter",
-    "Room",
-    "Retrofit",
-    "Clean Architecture / MVVM"
-   ]
-  },
-  {
-   "category": "Blockchain & Web3",
-   "items": [
-    "Smart Contract Development & Auditing (Solidity, Mythril)",
-    "DApp Integration",
-    "Independent Blockchain Bug Bounty Hunting"
+    "WordPress",
+    "Custom themes and child themes",
+    "Custom plugins",
+    "WooCommerce",
+    "Elementor Pro",
+    "Astra",
+    "Custom post types",
+    "Paystack and bank-transfer payments",
+    "Rank Math SEO",
+    "WPForms"
    ]
   },
   {
@@ -78,12 +43,19 @@
    ]
   },
   {
-   "category": "AI & DevOps Tools",
+   "category": "Programming Languages",
    "items": [
-    "AI-Assisted Architecture (Claude Code CLI, LLM workflows)",
-    "Git/GitHub",
-    "Docker",
-    "Kubernetes"
+    "Kotlin",
+    "Solidity",
+    "PHP",
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "SQL",
+    "TypeScript",
+    "Go",
+    "Dart"
    ]
   },
   {
@@ -98,13 +70,6 @@
    ]
   },
   {
-   "category": "Other Tools & Platforms",
-   "items": [
-    "Microsoft Office Suite",
-    "Google Workspace"
-   ]
-  },
-  {
    "category": "Frontend",
    "items": [
     "Next.js",
@@ -116,49 +81,86 @@
    ]
   },
   {
-   "category": "WordPress",
+   "category": "Mobile Development",
    "items": [
-    "WordPress",
-    "Elementor Pro",
-    "Astra",
-    "Custom plugins and themes"
+    "Android",
+    "Jetpack Compose",
+    "KMP (Kotlin Multiplatform Mobile)",
+    "Coroutines",
+    "Hilt",
+    "Flutter",
+    "Room",
+    "Retrofit",
+    "Clean Architecture / MVVM"
+   ]
+  },
+  {
+   "category": "AI & DevOps Tools",
+   "items": [
+    "AI-Assisted Architecture (Claude Code CLI, LLM workflows)",
+    "Git/GitHub",
+    "Docker",
+    "Kubernetes"
+   ]
+  },
+  {
+   "category": "AI & Machine Learning",
+   "items": [
+    "LLM application development (Qwen, Claude)",
+    "Model routing and cost optimisation",
+    "RAG and LLM orchestration",
+    "Fraud detection modelling",
+    "scikit-learn",
+    "Random Forest",
+    "Fine-tuning small open-source models with LoRA (Hugging Face; currently learning)"
+   ]
+  },
+  {
+   "category": "Blockchain & Web3",
+   "items": [
+    "Smart Contract Development & Auditing (Solidity, Mythril)",
+    "DApp Integration",
+    "Independent Blockchain Bug Bounty Hunting"
+   ]
+  },
+  {
+   "category": "Other Tools & Platforms",
+   "items": [
+    "Microsoft Office Suite",
+    "Google Workspace"
    ]
   }
  ],
  "experience": [
   {
-   "title": "Software Engineer (Android & Blockchain)",
-   "company": "ALAT (Nigerian Financial Institution)",
-   "location": "Hybrid",
-   "start": "Nov 2024",
-   "end": "Present",
-   "highlights": [
-    "Built the Wema Agent mobile app end-to-end — from project scaffolding through pilot phase — using Kotlin, Jetpack Compose, and Hilt, within a 200+ engineer organization.",
-    "Shipped the authentication feature for ALAT's core banking app, used by over 2 million users.",
-    "Contributed to migrating ALAT's legacy 1.0 codebase from XML/View-based UI to Kotlin and Jetpack Compose.",
-    "Accelerated delivery by embedding AI-assisted development tools, including Claude Code CLI, into daily workflows for codebase structuring and complex problem-solving.",
-    "Collaborated with cross-functional teams to design and integrate RESTful and gRPC APIs between mobile clients and backend microservices.",
-    "Optimization of existing software and addition of new features to existing software.",
-    "Conduct unit testing to ensure the robustness and quality of the applications.",
-    "Troubleshoot, debug, and resolve technical issues in a timely manner.",
-    "Ensure the security and performance of mobile applications by contributing to code reviews and technical documentation.",
-    "Participate in agile development methodologies such as SCRUM to improve the development process."
-   ],
-   "alt_titles": [
-    "QA Engineer"
-   ]
-  },
-  {
-   "title": "Founder & Lead Developer",
-   "company": "Artix Solutions (registered web development agency)",
+   "title": "Founder & Owner",
+   "company": "Artix Solutions (registered web design and development company)",
    "location": "Lagos, Nigeria",
    "start": "2021",
    "end": "Present",
    "highlights": [
-    "Founded and run a registered web development agency, handling client acquisition, scoping, delivery and support.",
-    "Delivered WordPress sites with custom themes and plugins for clients including Fort Kovant Legal Practitioners, TheAcemanplus Ventures and the Olusegun Fadare Foundation.",
+    "Started taking client projects in 2021 and grew the work into Artix Solutions, a registered web design and development company that I own and run, taking each project from requirements through launch and handover.",
+    "Built a custom WordPress child theme for a political campaign website: modular PHP, an admin settings screen, a CV and talent database, WooCommerce donations through Paystack and bank transfer, newsletter, gallery, events and map modules, and a manifesto PDF generator.",
+    "Designed and built live WordPress sites: fortkovant.com, atlasmeridianhomes.com, kovantpartners.com, tlfimmigration.com, olusegunfadarefoundation.org, theacemanplus.com and the company's own artixsolutions.com.ng.",
+    "Implemented Paystack payments on a Bagisto (Laravel) e-commerce store for Spartapp.",
     "Built custom client platforms in Laravel, including immigration case-management systems with client portals and role-based admin panels.",
-    "Built an internal Python lead-generation and outreach automation tool for the agency."
+    "Handle the business end as well as the build: scoping, pricing, client communication and handover."
+   ],
+   "alt_titles": []
+  },
+  {
+   "title": "Software Engineer (Android)",
+   "company": "Confidential (Financial Services)",
+   "location": "Lagos, Nigeria",
+   "start": "Jul 2025",
+   "end": "Present",
+   "highlights": [
+    "Build and ship production Android features in Kotlin and Jetpack Compose (Hilt, Coroutines, MVVM / Clean Architecture) for a financial institution's mobile apps.",
+    "Design and integrate REST and gRPC APIs between the mobile clients and backend microservices.",
+    "Work inside a bank's engineering process: Git workflows, code review, CI and unit testing for apps that run in production.",
+    "Use AI-assisted tools (Cursor, Claude Code CLI) to scaffold code and tests, and review the output before it is committed.",
+    "Contributed to migrating a legacy XML/View-based codebase to Jetpack Compose.",
+    "Troubleshoot, debug and resolve production issues, and contribute to code reviews and technical documentation."
    ],
    "alt_titles": []
   },
@@ -170,9 +172,7 @@
    "end": "Jul 2025",
    "highlights": [
     "Collaborated closely with the Team Lead to ensure seamless operations within the sales and relationship management team, fostering strong team dynamics and enhancing service delivery, which led to increased client satisfaction and loyalty among affluent customers.",
-    "Analyzed client feedback and sales metrics to identify areas for improvement, supporting strategic decisions that enhance sales effectiveness and client engagement.",
-    "Participated in cross-departmental initiatives to promote collaboration and streamline processes, contributing to greater operational efficiency and a unified approach to client relationship management.",
-    "Assisted in developing engagement strategies tailored to affluent clients, aligned with organizational objectives, which increased client retention and positively impacted overall profitability."
+    "Analyzed client feedback and sales metrics to identify areas for improvement, supporting strategic decisions that enhance sales effectiveness and client engagement."
    ],
    "alt_titles": []
   },
@@ -183,16 +183,13 @@
    "start": "Jan 2024",
    "end": "Nov 2024",
    "highlights": [
-    "Engineered and maintained full-stack web solutions using Laravel, Next.js, and modern JavaScript, delivering functional, performant interfaces for client platforms.",
-    "Conducted smart contract security audits using Mythril for enterprise clients (findings confidential under NDA).",
-    "Developed a secure lawyer directory platform for Edo State with role-based access control and advanced search, driving a 25% increase in user engagement.",
-    "Orchestrated deployment of production platforms, optimizing server configuration and SEO.",
-    "Designed, developed, and maintained web applications using technologies such as HTML, CSS, JavaScript, Laravel, and WordPress, ensuring high functionality and performance.",
-    "Collaborated with cross-functional teams—including designers, project managers, and clients—to translate requirements into technical specifications and deliver comprehensive web solutions.",
-    "Established a WordPress news blog from inception, focusing on user-friendly design, efficient content management, and SEO optimization to enhance online visibility.",
-    "Ensured code quality through rigorous unit and integration testing, while adhering to industry best practices and standards.",
-    "Facilitated regular code reviews and participated in knowledge-sharing sessions to promote team learning and development.",
-    "Successfully launched several websites, including https://www.smemediangr.com, https://www.onegheselefoundation.com, https://www.nbaedostate.com, and https://www.spartapp.ng."
+    "Built and maintained full-stack web platforms with Laravel and Next.js for client projects.",
+    "Developed a lawyer directory for Edo State with role-based access control and advanced search, driving a 25% increase in user engagement.",
+    "Developed Android features for client mobile apps, including the Spartapp app.",
+    "Set up a WordPress news blog from scratch, with an editor-friendly content workflow and SEO.",
+    "Ran smart contract security audits with Mythril for clients (findings confidential under NDA).",
+    "Handled deployment of production platforms, including server configuration and SEO.",
+    "Launched several websites, including smemediangr.com, onegheselefoundation.com, nbaedostate.com and spartapp.ng."
    ],
    "alt_titles": []
   },
@@ -205,12 +202,7 @@
    "highlights": [
     "Directed the full lifecycle development of a high-volume e-commerce platform, ensuring seamless integration between complex back-end logic and responsive front-end interfaces.",
     "Architected a highly scalable backend infrastructure using Laravel, optimizing database queries and server resources to successfully process up to 300,000 daily requests.",
-    "Designed engaging and accessible user interfaces using Laravel Blade, Bootstrap 4, and JavaScript, directly increasing customer retention and conversion rates.",
-    "Spearheaded the development of the Songuyo e-commerce platform, overseeing both front-end and back-end functionalities to ensure seamless integration and performance.",
-    "Back-end Development: Engineered a robust back-end framework using Laravel, enhancing platform reliability and scalability to efficiently accommodate high traffic volumes.",
-    "Front-end Development: Designed and implemented an engaging user interface utilizing Laravel Blade, HTML, Bootstrap 4, CSS, and JavaScript, significantly improving user experience and boosting customer engagement and conversion rates.",
-    "Played a pivotal role in the successful launch of the platform, which is capable of processing 300,000 requests daily, directly impacting organizational performance by enabling operational scalability and meeting customer demands.",
-    "Contributed to establishing Songuyo as a competitive entity in the e-commerce sector, laying a strong foundation for future growth and increased revenue potential through strategic development initiatives."
+    "Designed engaging and accessible user interfaces using Laravel Blade, Bootstrap 4, and JavaScript, directly increasing customer retention and conversion rates."
    ],
    "alt_titles": []
   },
@@ -222,11 +214,7 @@
    "end": "Aug 2021",
    "highlights": [
     "Administered and maintained mission-critical software and database systems supporting over 2,000 students, guaranteeing zero downtime during exam administration periods.",
-    "Diagnosed, resolved, and optimized network infrastructure and hardware configurations across a 400-node computer network to maximize operational efficiency.",
-    "Managed the software and database systems for exam administration, impacting over 2,000 students and ensuring accurate and timely assessment processes.",
-    "Provided technical and hardware support, which significantly enhanced exam quality, leading to increased student satisfaction and improved overall exam results.",
-    "Integrated and connected over 400 computer systems, resulting in enhanced performance and operational efficiency across the organization.",
-    "Diagnosed and resolved network component malfunctions, ensuring uninterrupted operations and maintaining high standards of service delivery."
+    "Diagnosed, resolved, and optimized network infrastructure and hardware configurations across a 400-node computer network to maximize operational efficiency."
    ],
    "alt_titles": []
   },
@@ -263,16 +251,23 @@
  ],
  "education": [
   {
+   "degree": "MBA",
+   "field": "",
+   "institution": "Ahmadu Bello University, Zaria",
+   "start": "",
+   "end": "In progress",
+   "details": ""
+  },
+  {
    "degree": "Bachelor of Science",
    "field": "Computer Science",
    "institution": "Adekunle Ajasin University",
-   "start": "",
-   "end": "",
+   "start": "2017",
+   "end": "2023",
    "details": ""
   }
  ],
  "certifications": [
-  "Kubernetes and Cloud Native Associate (KCNA) — CNCF (exam scheduled, Sep 2026)",
   "Introduction to Linux (LF101 / LFS101) — The Linux Foundation, Aug 2026",
   "Introduction to Kubernetes (LF158 / LFS158) — The Linux Foundation, Aug 2026",
   "Kubernetes and Cloud Native Essentials (LF250 / LFS250) — The Linux Foundation, Aug 2026",
@@ -287,15 +282,137 @@
   "English(fluent)"
  ],
  "suggested_roles": [
-  "Android Software Engineer",
+  "WordPress Developer",
   "Full-Stack Developer",
-  "Blockchain Developer",
-  "Smart Contract Auditor",
+  "PHP / Laravel Developer",
+  "Android Software Engineer",
   "Mobile Application Developer",
-  "Web Developer"
+  "Web Developer",
+  "Blockchain Developer",
+  "Smart Contract Auditor"
  ],
- "years_experience": 3.5,
  "public_projects": [
+  {
+   "name": "Campaign website: custom WordPress child theme",
+   "url": "",
+   "description": "A custom child theme for a political campaign website, built as modular PHP rather than page-builder layouts.",
+   "highlights": [
+    "An admin settings screen for the site's content, plus a CV and talent database.",
+    "Donations through WooCommerce with Paystack and bank transfer.",
+    "Newsletter, gallery, events and map modules, and a manifesto PDF generator."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": false
+  },
+  {
+   "name": "Fort Kovant Legal Practitioners website",
+   "url": "https://fortkovant.com",
+   "description": "Website for a Lagos law firm specialising in financial-crime defence, real estate and fund recovery.",
+   "highlights": [
+    "WordPress with Astra and Elementor Pro; Rank Math for SEO and LiteSpeed Cache for speed.",
+    "WhatsApp consultation and contact flows, MailPoet newsletter and a custom REST endpoint.",
+    "Delivered through Artix Solutions."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": true
+  },
+  {
+   "name": "Atlas Meridian Homes website",
+   "url": "https://atlasmeridianhomes.com",
+   "description": "Website for a Lagos real estate developer: project pipeline, featured builds and enquiry flows.",
+   "highlights": [
+    "Property listings built as a custom post type with their own fields, so the client adds a build like a post.",
+    "WordPress with Hello Elementor and Elementor Pro; enquiries through WPForms.",
+    "Delivered through Artix Solutions."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": true
+  },
+  {
+   "name": "Kovant Partners website",
+   "url": "https://kovantpartners.com",
+   "description": "Website for an immigration advisory firm that helps people of extraordinary ability with US and UK visas (EB-1A, EB-2 NIW, O-1, UK Global Talent).",
+   "highlights": [
+    "A page for each visa route, an eligibility check and a free assessment booking flow.",
+    "WordPress with Elementor. Delivered through Artix Solutions."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": true
+  },
+  {
+   "name": "TLF Immigration website",
+   "url": "https://tlfimmigration.com",
+   "description": "Website for a visa advisory service covering study, visit, work, family and talent routes to the UK, US, Canada, Australia and other countries.",
+   "highlights": [
+    "Route pages, a free eligibility evaluation reviewed by an adviser, and a visa guides section.",
+    "WordPress with Astra and Elementor. Delivered through Artix Solutions."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": true
+  },
+  {
+   "name": "Olusegun Fadare Empowerment Foundation (OFEF) website",
+   "url": "https://olusegunfadarefoundation.org",
+   "description": "Website for a Nigerian non-profit working on human rights education, youth development and humanitarian programmes.",
+   "highlights": [
+    "WordPress with Astra and Elementor, plus a custom plugin.",
+    "Programme pages, news, gallery, governance and volunteer contact, with online donations through Paystack.",
+    "Delivered through Artix Solutions."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": true
+  },
+  {
+   "name": "TheAcemanplus Ventures website",
+   "url": "https://theacemanplus.com",
+   "description": "Website for TheAcemanplus Ventures, a brand strategy consultancy in Abuja.",
+   "highlights": [
+    "WordPress with an Astra child theme, Elementor Pro and custom acp-* plugins; delivered through Artix Solutions.",
+    "Documented architecture and MVP build plan; reproducible dev environment in GitHub Codespaces with bootstrap scripts."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": true
+  },
+  {
+   "name": "Artix Solutions website",
+   "url": "https://artixsolutions.com.ng",
+   "description": "The company site for Artix Solutions: services, industries, work and resources.",
+   "highlights": [
+    "WordPress with Astra and Elementor.",
+    "Ask Artix, an assistant that answers visitors' questions from the site's own pages and guides."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": true
+  },
+  {
+   "name": "SMEMediaNGR",
+   "url": "https://www.smemediangr.com",
+   "description": "WordPress-based news blog focused on user-friendly design and content management.",
+   "highlights": [
+    "Built from inception with SEO optimization.",
+    "Efficient content management system for editorial team."
+   ],
+   "tags": [
+    "WordPress"
+   ],
+   "wordpress_site": false
+  },
   {
    "name": "Songuyo E-commerce Platform",
    "url": "https://www.songuyo.com",
@@ -304,6 +421,9 @@
     "Led full-stack development using Laravel (backend) and Laravel Blade, Bootstrap 4, CSS, JavaScript (frontend).",
     "Improved user experience and conversion rates through responsive UI design.",
     "Scaled backend infrastructure to handle high traffic loads reliably."
+   ],
+   "tags": [
+    "Platforms & APIs"
    ]
   },
   {
@@ -314,50 +434,41 @@
     "Incorporated role-based access control and secure authentication.",
     "Resulted in a 25% increase in user engagement.",
     "Optimized for SEO and performance."
+   ],
+   "tags": [
+    "Platforms & APIs"
    ]
   },
   {
-   "name": "SMEMediaNGR",
-   "url": "https://www.smemediangr.com",
-   "description": "WordPress-based news blog focused on user-friendly design and content management.",
-   "highlights": [
-    "Built from inception with SEO optimization.",
-    "Efficient content management system for editorial team."
-   ]
-  },
-  {
-   "name": "One Ghesele Foundation",
-   "url": "https://www.onegheselefoundation.com",
-   "description": "Nonprofit organization website.",
-   "highlights": [
-    "Delivered as part of client web solutions portfolio."
+   "name": "Bagisto Paystack payment gateway",
+   "url": "https://github.com/toluwagbemiga/bagisto-paystack",
+   "description": "Open-source package that adds Paystack payments to Bagisto v2 (Laravel e-commerce).",
+   "highlights": [],
+   "tags": [
+    "Platforms & APIs"
    ]
   },
   {
    "name": "SpartApp",
    "url": "https://www.spartapp.ng",
-   "description": "Web application developed for client.",
+   "description": "Client platform with a mobile app and an e-commerce store.",
    "highlights": [
-    "Part of multiple successfully launched websites during tenure at Givitec."
+    "Developed Android features for the Spartapp mobile app at Givitec.",
+    "Added Paystack payments to its Bagisto (Laravel) store; the gateway is open source (Bagisto Paystack)."
+   ],
+   "tags": [
+    "Platforms & APIs"
    ]
   },
   {
-   "name": "Olusegun Fadare foundation",
-   "url": "https://olusegunfadarefoundation.org",
-   "description": "An Ngo foundation ",
+   "name": "One Ghesele Foundation",
+   "url": "https://www.onegheselefoundation.com",
+   "description": "Website for a non-profit foundation.",
    "highlights": [
-    "Used wordpress",
-    "Custom plugin",
-    "custom theme"
-   ]
-  },
-  {
-   "name": "The Aceman plus",
-   "url": "https://theacemanplus.com",
-   "description": "Website for TheAcemanplus Ventures, a brand strategy consultancy in Abuja.",
-   "highlights": [
-    "WordPress with an Astra child theme, Elementor Pro and custom acp-* plugins; delivered through Artix Solutions.",
-    "Documented architecture and MVP build plan; reproducible dev environment in GitHub Codespaces with bootstrap scripts."
+    "Launched during my time at Givitec."
+   ],
+   "tags": [
+    "Client sites"
    ]
   },
   {
@@ -453,35 +564,34 @@
    "highlights": [
     "REST APIs with validation and tests, click analytics, SQLite storage, responsive React + TypeScript UI."
    ]
-  },
-  {
-   "name": "Bagisto Paystack payment gateway",
-   "url": "https://github.com/toluwagbemiga/bagisto-paystack",
-   "description": "Open-source package that adds Paystack payments to Bagisto v2 (Laravel e-commerce).",
-   "highlights": []
-  },
-  {
-   "name": "Fort Kovant Legal Practitioners website",
-   "url": "https://fortkovant.com",
-   "description": "Website for a Lagos law firm specialising in financial-crime defence, real estate and fund recovery.",
-   "highlights": [
-    "WordPress with the Astra theme; WhatsApp consultation and contact flows; delivered through Artix Solutions."
-   ]
   }
  ],
  "private_projects_summary": "Also builds private client platforms (immigration case management, ESG compliance SaaS, creator monetization) that can't be shown publicly.",
  "open_to": {
   "roles": [
-   "Android Software Engineer",
+   "WordPress Developer",
    "Full-Stack Developer",
-   "Blockchain Developer",
-   "Smart Contract Auditor",
+   "PHP / Laravel Developer",
+   "Android Software Engineer",
    "Mobile Application Developer",
    "Web Developer",
-   "Wordpress Developer",
-   "PHP backend developer"
+   "Blockchain Developer",
+   "Smart Contract Auditor"
   ],
   "arrangements": "Hybrid or remote in Lagos, Nigeria; remote worldwide",
   "status": "Open to new roles"
- }
+ },
+ "web_since": 2021,
+ "experience_summary": "Building websites since 2021; Android engineer in financial services since Jul 2025",
+ "focus": "WordPress, PHP and Laravel, full-stack web, and Android in Kotlin",
+ "core_stack": [
+  "WordPress",
+  "PHP",
+  "Laravel",
+  "MySQL",
+  "WooCommerce",
+  "Next.js",
+  "Kotlin",
+  "Jetpack Compose"
+ ]
 }

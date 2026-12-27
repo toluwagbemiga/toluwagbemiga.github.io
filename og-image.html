@@ -10,6 +10,7 @@
     background: linear-gradient(135deg, #0c1110 0%, #14201d 55%, #0c1110 100%);
     color: #eef1ef;
     overflow: hidden;
+    position: relative;
   }
   .wrap {
     width: 100%; height: 100%;
@@ -36,22 +37,24 @@
     font-size: 20px;
     font-weight: 700;
     width: fit-content;
+    align-self: flex-start;
     margin-bottom: 28px;
   }
-  .dot { width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
-  h1 { font-size: 68px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 14px; }
+  .badge { white-space: nowrap; }
+  .dot { display: inline-block; flex: none; width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+  h1 { font-size: 68px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 14px; }
   .role { font-size: 32px; font-weight: 700; color: #6ee9d6; margin-bottom: 22px; }
   .desc { font-size: 24px; color: #b7c2bc; max-width: 900px; line-height: 1.45; }
   .footer { position: absolute; bottom: 60px; left: 96px; font-size: 22px; color: #7fe6d2; font-weight: 700; }
 </style>
 </head>
 <body>
+  <div class="glow"></div>
   <div class="wrap">
-    <div class="glow"></div>
     <span class="badge"><span class="dot"></span>Open to new roles</span>
     <h1>Tolulope Gbenga</h1>
-    <p class="role">Software Engineer &mdash; Android &amp; Blockchain</p>
-    <p class="desc">Shipping Kotlin &amp; Jetpack Compose at ALAT (2M+ users). Full-stack web + Solidity smart contract auditing.</p>
+    <p class="role">Software Engineer &middot; Full-Stack Web, WordPress and Android</p>
+    <p class="desc">Custom WordPress themes and plugins, WooCommerce and Laravel, building client websites since 2021. Android in Kotlin and Jetpack Compose.</p>
     <div class="footer">toluwagbemiga.github.io</div>
   </div>
 </body>
